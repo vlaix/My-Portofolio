@@ -245,12 +245,6 @@
                     <div class="lg:col-span-5 flex justify-center" data-aos="fade-left" data-aos-duration="800">
                         <div class="relative w-full max-w-sm">
 
-                            <!-- Corner Brackets HUD Accents -->
-                            <div class="absolute -top-3 -left-3 w-6 h-6 border-t-2 border-l-2 border-[#FCEE0A] z-20"></div>
-                            <div class="absolute -top-3 -right-3 w-6 h-6 border-t-2 border-r-2 border-[#00F0FF] z-20"></div>
-                            <div class="absolute -bottom-3 -left-3 w-6 h-6 border-b-2 border-l-2 border-[#00F0FF] z-20"></div>
-                            <div class="absolute -bottom-3 -right-3 w-6 h-6 border-b-2 border-r-2 border-[#FCEE0A] z-20"></div>
-
                             <!-- Decorative HUD Corner Tech Marks -->
                             <div class="absolute -top-6 left-0 text-[10px] font-mono text-[#FCEE0A]/60">
                                 // TARGET: VALDI_PORTFOLIO_PRIMARY
