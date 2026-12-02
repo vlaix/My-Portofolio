@@ -77,4 +77,22 @@ class PortfolioTest extends TestCase
         $response->assertStatus(200);
         $response->assertHeader('Content-Type', 'application/pdf');
     }
+
+    /**
+     * Test that Headless Mikey uses Construct 3 instead of Unity.
+     */
+    public function test_headless_mikey_uses_construct_3_instead_of_unity(): void
+    {
+        $this->seed([ProjectSeeder::class, SkillSeeder::class]);
+
+        $response = $this->get(route('projects.show', 'headless-mikey'));
+
+        $response->assertStatus(200);
+        $response->assertSee('Headless Mikey');
+        $response->assertSee('Construct 3');
+        $response->assertSee('CONSTRUCT 3 2077');
+        $response->assertDontSee('UNITY ENGINE');
+        $response->assertDontSee('# Unity');
+        $response->assertDontSee('# C#');
+    }
 }

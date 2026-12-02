@@ -463,7 +463,11 @@
     <footer class="border-t border-[#242731] py-8 bg-black mt-20 font-mono text-xs text-slate-500">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-2">
             <p>&copy; {{ date('Y') }} Reyvaldi Tri Hanggara Putra</p>
-            <p class="text-[10px] text-slate-600 uppercase tracking-widest">// NIGHT CITY ARCHIVES // UNITY ENGINE 2077</p>
+            @php
+                $footerTechs = is_array($project->technologies) ? $project->technologies : [];
+                $footerEngine = in_array('Construct 3', $footerTechs, true) ? 'CONSTRUCT 3' : 'UNITY ENGINE';
+            @endphp
+            <p class="text-[10px] text-slate-600 uppercase tracking-widest">// NIGHT CITY ARCHIVES // {{ $footerEngine }} 2077</p>
         </div>
     </footer>
 
